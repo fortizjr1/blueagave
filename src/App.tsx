@@ -107,11 +107,11 @@ const App = () => {
       <section className="relative h-screen flex items-center pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
            <img 
-             src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&q=80&w=2000" 
-             alt="Agave Background" 
-             className="w-full h-full object-cover"
+             src="https://images.unsplash.com/photo-1634148450143-611388686e06?auto=format&fit=crop&q=80&w=2000" 
+             alt="Agave Field in Tequila" 
+             className="absolute inset-0 w-full h-full object-cover"
            />
-           <div className="absolute inset-0 bg-agave-blue/80 backdrop-blur-[2px]"></div>
+           <div className="absolute inset-0 bg-agave-blue/40"></div>
            <div className="absolute top-[-10%] right-[-5%] w-[60%] h-[120%] bg-agave-sage/10 rounded-full blur-3xl transform rotate-12"></div>
         </div>
 
